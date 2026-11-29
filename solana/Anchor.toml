@@ -1,0 +1,22 @@
+skip_local_validator = true
+
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+damma_laudos = "AHGxMD57J2xMCsVsTBnCLnpGMKhytbYDbvV2GdCdLBuo"
+
+[programs.localnet]
+damma_laudos = "AHGxMD57J2xMCsVsTBnCLnpGMKhytbYDbvV2GdCdLBuo"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]

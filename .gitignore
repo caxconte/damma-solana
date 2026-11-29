@@ -1,0 +1,11 @@
+# Builds e dependências
+target/
+.anchor/
+node_modules/
+test-ledger/
+
+# Carteiras e chaves locais: nunca vão para o repositório
+id.json
+*-keypair.json
+.env
+.env.*
