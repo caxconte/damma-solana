@@ -53,3 +53,12 @@ node registrar-laudo.mjs <carteira.json> ../idl/damma_laudos.json <numero> <cont
 ```
 
 `resultado`: `integro`, `so-forma`, `alterado`, `gerado-por-ia`, `misto` ou `inconclusivo`.
+
+## Licença
+
+GNU Affero General Public License v3.0 (arquivo `LICENSE` na raiz). A marca e o logotipo DAMMA não estão incluídos na licença do código.
+
+## Projeto relacionado
+
+Site e análise de notícias que geram os laudos: https://github.com/caxconte/damma-mvp (instância publicada: https://damma-mvp.vercel.app).
+
